@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-plotting = ["plotly>=7.1.0"]
+plotting = ["plotly>=7.2.0"]
 dev = [
     "jupyter>=1.1.1",
     "maturin>=1.15.0,<2.0",
